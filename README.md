@@ -25,18 +25,6 @@ Curiosity keeps me exploring new tools, ideas and technologies. I read and resea
 
 ---
 
-### Projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [ai-anomaly-pipeline](https://github.com/Renn-Amm/ai-anomaly-pipeline) | FastAPI service that checks sensor data for anomalies and scores data quality. 49 tests, 91% coverage. | Python, FastAPI, Docker |
-| [Progress-Tracker](https://github.com/Renn-Amm/Progress-Tracker) | Habit tracker where your habits grow a virtual plant. | React, TypeScript, Express, Supabase |
-| [D-Mar-Learn](https://github.com/Renn-Amm/D-Mar-Learn) | English-learning site with games, a premium tier and an admin dashboard. | Flask, MySQL, JavaScript |
-| [HW1-The-Faulty-Server](https://github.com/Renn-Amm/HW1-The-Faulty-Server) | API client that handles rate limits, retries and timeouts. | Python, asyncio, httpx |
-| [CS414-Fundamentals-of-Blockchain](https://github.com/Renn-Amm/CS414-Fundamentals-of-Blockchain) | Gossip protocol simulator with 100 nodes. | Python, Docker |
-
----
-
 ### Work with me
 
 Open to freelance projects and collaborations. Have something in mind? Send me an email.
