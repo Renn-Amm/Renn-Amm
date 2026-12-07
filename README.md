@@ -5,26 +5,14 @@
 
 ### About me
 
-I'm a developer based in Barcelona, working on workflow automation, AI features and full-stack web apps.
+I am **Aung Min Myat**, a developer based in Barcelona. I work on automation, AI and full-stack web apps.
 
-I help teams spend less time on manual work. That means CRM workflows, automated emails, data trackers, and the apps and APIs that connect them. I have an MSc in Computer Science from Harbour.Space University.
+I build projects one after another because I enjoy finding real problems and creating solutions that work. Lately that means automating the boring stuff, like workflows that save a billing team 2 to 4 hours a day, or a tracker that finds viral fashion videos so a brand doesn't have to search by hand every week.
 
-I'm a strong problem solver. I work fast, keep things simple, and work well in a team, whether that's designers, developers, or non-technical teams like marketing and billing.
+I'm a strong problem solver, I work fast, and I work well with teams, whether that's developers, designers or marketing. I have an MSc in Computer Science from Harbour.Space University.
 
-I'm open to freelance projects and collaborations.
-
-**What I can help with**
-
-- Workflow automation with HubSpot, n8n and Zapier
-- AI features using the OpenAI and Claude APIs
-- Data trackers that collect data into Google Sheets or a database
-- Web apps and APIs with React, TypeScript and Python
-
-**Results**
-
-- CRM workflows for a SaaS billing team: saves them 2 to 4 hours a day
-- Automated follow-up emails for marketing and billing: saves 2 to 3 hours a day
-- Viral video tracker for a fashion brand: replaced hours of manual searching every week
+My philosophy is simple: **Be curious.**<br>
+Curiosity keeps me exploring new tools, ideas and technologies. I read and research a lot, and I like to stay up to date with the latest tech news.
 
 ---
 
@@ -51,6 +39,8 @@ I'm open to freelance projects and collaborations.
 
 ### Work with me
 
-Have a project, or an idea to build together? Email me with what you need.
+Open to freelance projects and collaborations. Have something in mind? Send me an email.
 
-[Email](mailto:aungminmyat2212@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aung-min-myat) · [Portfolio](https://renn-amm.github.io/Portfolio/)
+Email: `aungminmyat2212@gmail.com`
+
+[LinkedIn](https://www.linkedin.com/in/aung-min-myat) · [Portfolio](https://renn-amm.github.io/Portfolio/)
