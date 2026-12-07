@@ -9,7 +9,7 @@ I am **Aung Min Myat**, a developer based in Barcelona. I work on automation, AI
 
 I build projects one after another because I enjoy finding real problems and creating solutions that work. Lately that means automating the boring stuff, like workflows that save a billing team 2 to 4 hours a day, or a tracker that finds viral fashion videos so a brand doesn't have to search by hand every week.
 
-I'm a strong problem solver, I work fast, and I work well with teams, whether that's developers, designers or marketing. I have an MSc in Computer Science from Harbour.Space University.
+I love solving problems, I like to keep things moving, and I work well with teams, whether that's developers, designers or marketing. I have an MSc in Computer Science from Harbour.Space University.
 
 My philosophy is simple: **Be curious.**<br>
 Curiosity keeps me exploring new tools, ideas and technologies. I read and research a lot, and I like to stay up to date with the latest tech news.
